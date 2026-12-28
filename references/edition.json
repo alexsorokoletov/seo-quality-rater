@@ -1,0 +1,791 @@
+{
+ "date": "December 10, 2026",
+ "source": "https://guidelines.raterhub.com/searchqualityevaluatorguidelines.pdf",
+ "sections": [
+  {
+   "id": "0.0",
+   "title": "The Search Experience",
+   "hash": "dbe4aab988b073f1"
+  },
+  {
+   "id": "0.1",
+   "title": "The Purpose of Search Quality Rating",
+   "hash": "df07b6929df7ef8e"
+  },
+  {
+   "id": "0.2",
+   "title": "Raters Must Represent People in their Rating Locale",
+   "hash": "80965e980d3a4d94"
+  },
+  {
+   "id": "0.3",
+   "title": "Browser Requirements",
+   "hash": "bb68b4898a67f930"
+  },
+  {
+   "id": "0.4",
+   "title": "Ad Blocking Extensions",
+   "hash": "0382c5b4288f6215"
+  },
+  {
+   "id": "0.5",
+   "title": "Internet Safety Information",
+   "hash": "c0e177eef510005c"
+  },
+  {
+   "id": "0.6",
+   "title": "The Role of Examples in these Guidelines",
+   "hash": "428bbb719819e0b3"
+  },
+  {
+   "id": "1.0",
+   "title": "Introduction to Page Quality Rating",
+   "hash": "89c4868470b4a570"
+  },
+  {
+   "id": "2.0",
+   "title": "Understanding Webpages and Websites",
+   "hash": "93630378425ab50f"
+  },
+  {
+   "id": "2.1",
+   "title": "Important Definitions",
+   "hash": "3592a202af6b71cc"
+  },
+  {
+   "id": "2.2",
+   "title": "Understanding the Purpose of a Webpage",
+   "hash": "ab01c3ca8500c90d"
+  },
+  {
+   "id": "2.3",
+   "title": "Your Money or Your Life (YMYL) Topics",
+   "hash": "466b3bccf78c118d"
+  },
+  {
+   "id": "2.4",
+   "title": "Understanding Webpage Content",
+   "hash": "555b8690cb9105e6"
+  },
+  {
+   "id": "2.4.1",
+   "title": "Identifying the Main Content (MC)",
+   "hash": "2144f6e32796d249"
+  },
+  {
+   "id": "2.4.2",
+   "title": "Identifying the Supplementary Content (SC)",
+   "hash": "73a5ab05f4634104"
+  },
+  {
+   "id": "2.4.3",
+   "title": "Identifying Advertisements/Monetization (Ads)",
+   "hash": "5377e48c96f4f0d8"
+  },
+  {
+   "id": "2.4.4",
+   "title": "Summary of the Parts of the Page",
+   "hash": "4eb0641aa4fb89c6"
+  },
+  {
+   "id": "2.5",
+   "title": "Understanding the Website",
+   "hash": "2bf9103692818b88"
+  },
+  {
+   "id": "2.5.1",
+   "title": "Finding the Homepage",
+   "hash": "11fe098709fc6638"
+  },
+  {
+   "id": "2.5.2",
+   "title": "Finding Who is Responsible for the Website and Who Created the Content on the Page",
+   "hash": "581ae05d5b0dc555"
+  },
+  {
+   "id": "2.5.3",
+   "title": "Finding About Us, Contact Information, and Customer Service Information",
+   "hash": "b3e9bf2539ee6f8e"
+  },
+  {
+   "id": "3.0",
+   "title": "Overall Page Quality Rating",
+   "hash": "f7d0508b85c23921"
+  },
+  {
+   "id": "3.1",
+   "title": "Page Quality Rating Considerations",
+   "hash": "ccc234038ec7ace9"
+  },
+  {
+   "id": "3.2",
+   "title": "Quality of the Main Content",
+   "hash": "cdf95f3a4c0ba5c9"
+  },
+  {
+   "id": "3.3",
+   "title": "Reputation of the Website and Content Creators",
+   "hash": "489f7c6e2f142961"
+  },
+  {
+   "id": "3.3.1",
+   "title": "Reputation of the Website",
+   "hash": "c34e9087ef48fcc7"
+  },
+  {
+   "id": "3.3.2",
+   "title": "Customer Reviews as Reputation Information",
+   "hash": "928e767a562f050c"
+  },
+  {
+   "id": "3.3.3",
+   "title": "How to Search for Reputation Information about a Website",
+   "hash": "1587a2e8c1b7fa5e"
+  },
+  {
+   "id": "3.3.4",
+   "title": "Reputation of the Content Creators",
+   "hash": "d4b4324d214971f3"
+  },
+  {
+   "id": "3.3.5",
+   "title": "What to Do When You Find No Reputation Information",
+   "hash": "c8fcd61c85d0c00e"
+  },
+  {
+   "id": "3.4",
+   "title": "Experience, Expertise, Authoritativeness, and Trust (E-E-A-T)",
+   "hash": "36214e668b65ebe0"
+  },
+  {
+   "id": "3.4.1",
+   "title": "YMYL Topics: Experience or Expertise?",
+   "hash": "39b7f9ce7530612b"
+  },
+  {
+   "id": "4.0",
+   "title": "Lowest Quality Pages",
+   "hash": "dfb85b9e3db060bf"
+  },
+  {
+   "id": "4.1",
+   "title": "Types of Lowest Quality Pages",
+   "hash": "fd0027280e319506"
+  },
+  {
+   "id": "4.2",
+   "title": "Harmful to Self or Other Individuals",
+   "hash": "46a61af6179c6318"
+  },
+  {
+   "id": "4.3",
+   "title": "Harmful to Specified Groups",
+   "hash": "dd5dd365f2ee0078"
+  },
+  {
+   "id": "4.4",
+   "title": "Harmfully Misleading Information",
+   "hash": "c719b061fcb006b3"
+  },
+  {
+   "id": "4.5",
+   "title": "Untrustworthy Webpages or Websites",
+   "hash": "e0b3121973f38e93"
+  },
+  {
+   "id": "4.5.1",
+   "title": "Inadequate Information about the Website or Content Creator for the Purpose of the Page",
+   "hash": "1184995e37fca015"
+  },
+  {
+   "id": "4.5.2",
+   "title": "Lowest E-E-A-T and Lowest Reputation of the Website or Content Creator",
+   "hash": "a6158e182ffb1e9b"
+  },
+  {
+   "id": "4.5.3",
+   "title": "Deceptive Page Purpose, Deceptive Information about the Website, Deceptive Design",
+   "hash": "b57a24c1480dd868"
+  },
+  {
+   "id": "4.5.4",
+   "title": "Deliberately Obstructed or Obscured MC",
+   "hash": "b3944b5ba3b462e6"
+  },
+  {
+   "id": "4.5.5",
+   "title": "Suspected Malicious Behavior",
+   "hash": "47ba3dd056cc0ede"
+  },
+  {
+   "id": "4.6",
+   "title": "Spammy Webpages",
+   "hash": "d2ea582141862255"
+  },
+  {
+   "id": "4.6.1",
+   "title": "Cannot Determine a Purpose, No MC, Little MC, Lowest Quality MC or No Added Value MC",
+   "hash": "dca510c1f8d96807"
+  },
+  {
+   "id": "4.6.2",
+   "title": "Hacked, Defaced, or Spammed Pages",
+   "hash": "45d2c8431dcc2641"
+  },
+  {
+   "id": "4.6.3",
+   "title": "Expired Domain Abuse",
+   "hash": "4254c5d097f4cc77"
+  },
+  {
+   "id": "4.6.4",
+   "title": "Site Reputation Abuse",
+   "hash": "a144885e79bec582"
+  },
+  {
+   "id": "4.6.5",
+   "title": "Scaled Content Abuse",
+   "hash": "c254c031c83bb2b1"
+  },
+  {
+   "id": "4.6.6",
+   "title": "MC Created with Little to No Effort, Little to No Originality, and Little to No Added Value for Website",
+   "hash": "1fd12fc0a7335321"
+  },
+  {
+   "id": "4.6.7",
+   "title": "How to Determine if Content is Copied",
+   "hash": "de4b246c0bfb9999"
+  },
+  {
+   "id": "4.7",
+   "title": "Examples of Lowest Quality Pages",
+   "hash": "672488bbba103a26"
+  },
+  {
+   "id": "5.0",
+   "title": "Low Quality Pages",
+   "hash": "d07b3287d0284484"
+  },
+  {
+   "id": "5.1",
+   "title": "Lacking E-E-A-T",
+   "hash": "4896745f170d762f"
+  },
+  {
+   "id": "5.2",
+   "title": "Low Quality Main Content",
+   "hash": "d4e7c0888728d126"
+  },
+  {
+   "id": "5.2.1",
+   "title": "MC is Created with Low Effort, Low Originality and Low Added Value for Website Visitors",
+   "hash": "7482d29c7c8ab0c2"
+  },
+  {
+   "id": "5.2.2",
+   "title": "Filler as a Poor User Experience",
+   "hash": "1321556ff67a5690"
+  },
+  {
+   "id": "5.2.3",
+   "title": "Mildly Misleading Main Content",
+   "hash": "259ab7d5dfa30259"
+  },
+  {
+   "id": "5.3",
+   "title": "Distracting Ads/SC",
+   "hash": "cf968ef7f7551ac0"
+  },
+  {
+   "id": "5.4",
+   "title": "Mildly Negative Reputation of the Website or Content Creator",
+   "hash": "a63c4740e4e56889"
+  },
+  {
+   "id": "5.5",
+   "title": "Unsatisfying Amount of Information about the Website or Content Creator",
+   "hash": "1d151f6080b462a3"
+  },
+  {
+   "id": "5.6",
+   "title": "Exaggerated or Mildly Misleading Information about the Website or Content Creator",
+   "hash": "d381668583df84c0"
+  },
+  {
+   "id": "5.7",
+   "title": "Examples of Low Quality Pages",
+   "hash": "65c80ed585e7f07f"
+  },
+  {
+   "id": "6.0",
+   "title": "Medium Quality Pages",
+   "hash": "8b1bc01f7605d7eb"
+  },
+  {
+   "id": "6.1",
+   "title": "Types of Medium Quality Pages",
+   "hash": "9d80ebe0712b426e"
+  },
+  {
+   "id": "6.2",
+   "title": "Examples of Medium Quality Pages",
+   "hash": "a94a41f23efc42aa"
+  },
+  {
+   "id": "7.0",
+   "title": "High Quality Pages",
+   "hash": "7b5a8541c947315e"
+  },
+  {
+   "id": "7.1",
+   "title": "High Quality Main Content",
+   "hash": "73cbad293ce891be"
+  },
+  {
+   "id": "7.2",
+   "title": "Positive Reputation",
+   "hash": "e4081b38f1c9e62d"
+  },
+  {
+   "id": "7.3",
+   "title": "High Level of E-E-A-T",
+   "hash": "1cae243ac5986539"
+  },
+  {
+   "id": "7.4",
+   "title": "Examples of High Quality Pages",
+   "hash": "df8f070c8c2ef975"
+  },
+  {
+   "id": "8.0",
+   "title": "Highest Quality Pages",
+   "hash": "dffd2764e2b14149"
+  },
+  {
+   "id": "8.1",
+   "title": "Very High Quality MC",
+   "hash": "f861d97386d16e2e"
+  },
+  {
+   "id": "8.2",
+   "title": "Very Positive Reputation",
+   "hash": "f185eef89af7a0b7"
+  },
+  {
+   "id": "8.3",
+   "title": "Very High Level of E-E-A-T",
+   "hash": "4ae4287677a9b0e6"
+  },
+  {
+   "id": "8.4",
+   "title": "Examples of Highest Quality Pages",
+   "hash": "c5982629ca24a9ce"
+  },
+  {
+   "id": "9.0",
+   "title": "Page Quality Criteria for Specific Types of Pages",
+   "hash": "e3b0c44298fc1c14"
+  },
+  {
+   "id": "9.1",
+   "title": "Ratings for Encyclopedia Pages",
+   "hash": "a1249ec3000ed5c2"
+  },
+  {
+   "id": "9.2",
+   "title": "Ratings for Pages with Error Messages or No MC",
+   "hash": "182a46dbcfb8b39a"
+  },
+  {
+   "id": "9.3",
+   "title": "Ratings for Forums and Q&A Pages",
+   "hash": "127aafb3cd170d95"
+  },
+  {
+   "id": "9.4",
+   "title": "Pages with Outdated Content",
+   "hash": "a4eaff79d509c20d"
+  },
+  {
+   "id": "10.0",
+   "title": "Page Quality Rating Tasks",
+   "hash": "14be61ed91439e7a"
+  },
+  {
+   "id": "10.1",
+   "title": "Instructions for Rating Page Quality Tasks",
+   "hash": "879e49b80c7cda8a"
+  },
+  {
+   "id": "11.0",
+   "title": "Page Quality Rating FAQs",
+   "hash": "d7d6bb519fc9b2d6"
+  },
+  {
+   "id": "12.0",
+   "title": "Understanding Search Users, Queries, and Results",
+   "hash": "199cffac790835e9"
+  },
+  {
+   "id": "12.1",
+   "title": "Important Rating Definitions and Ideas",
+   "hash": "55712f14a801baa2"
+  },
+  {
+   "id": "12.2",
+   "title": "Understanding the Query",
+   "hash": "b67944335c6a7b7b"
+  },
+  {
+   "id": "12.3",
+   "title": "Locale and User Location",
+   "hash": "409d8fe394faa31b"
+  },
+  {
+   "id": "12.4",
+   "title": "Queries with an Explicit Location",
+   "hash": "d02dbe5b7a9ea3d2"
+  },
+  {
+   "id": "12.5",
+   "title": "Query Interpretations",
+   "hash": "47dcec27e4e339a4"
+  },
+  {
+   "id": "12.5.1",
+   "title": "Queries with One Interpretation",
+   "hash": "b055774bb6660b55"
+  },
+  {
+   "id": "12.5.2",
+   "title": "Queries with Multiple Interpretations",
+   "hash": "ae4d4bff2b362bc7"
+  },
+  {
+   "id": "12.6",
+   "title": "Query Meanings Can Change Over Time",
+   "hash": "5a64c2a8deb2f274"
+  },
+  {
+   "id": "12.7",
+   "title": "Understanding User Intent",
+   "hash": "22df7f24093c660b"
+  },
+  {
+   "id": "12.7.1",
+   "title": "Know and Know Simple Queries",
+   "hash": "a7f3b4f65fa5c253"
+  },
+  {
+   "id": "12.7.2",
+   "title": "Do Queries",
+   "hash": "7da410d576f34cb0"
+  },
+  {
+   "id": "12.7.3",
+   "title": "Website Queries",
+   "hash": "87b1b5add46d1ba4"
+  },
+  {
+   "id": "12.7.4",
+   "title": "Visit-in-Person Queries and User Location",
+   "hash": "cd61e8df16eb3c20"
+  },
+  {
+   "id": "12.7.5",
+   "title": "Queries with Multiple User Intents",
+   "hash": "2c9fab96fccbfca6"
+  },
+  {
+   "id": "12.7.6",
+   "title": "Multi-Part Queries",
+   "hash": "2f2a4353ac2d6fb0"
+  },
+  {
+   "id": "12.8",
+   "title": "Understanding Result Blocks",
+   "hash": "e58da384a020ef56"
+  },
+  {
+   "id": "12.8.1",
+   "title": "Web Search Result Block Examples",
+   "hash": "8df7cb3f0291b39f"
+  },
+  {
+   "id": "12.8.2",
+   "title": "Special Content Result Block Examples",
+   "hash": "cea0cc1fb3e4826a"
+  },
+  {
+   "id": "13.0",
+   "title": "Rating Using the Needs Met Scale",
+   "hash": "58f309eb8997afae"
+  },
+  {
+   "id": "13.1",
+   "title": "Rating Result Blocks: Block Content and Landing Pages",
+   "hash": "89b1015b09beab79"
+  },
+  {
+   "id": "13.2",
+   "title": "Fully Meets (FullyM)",
+   "hash": "24ba38bb207b3923"
+  },
+  {
+   "id": "13.2.1",
+   "title": "Examples of Queries That Cannot Have Fully Meets Results",
+   "hash": "356218cac5d294b9"
+  },
+  {
+   "id": "13.2.2",
+   "title": "Examples of Fully Meets (FullyM) Result Blocks",
+   "hash": "4eccf50f64a46c83"
+  },
+  {
+   "id": "13.2.3",
+   "title": "Highly Meets+ (HM+)",
+   "hash": "a00dbf1b5f4cb84f"
+  },
+  {
+   "id": "13.2.4",
+   "title": "Examples of Highly Meets+ (HM+) Result Blocks",
+   "hash": "e144b42982563501"
+  },
+  {
+   "id": "13.3",
+   "title": "Highly Meets (HM)",
+   "hash": "611d4ea31b5b82ac"
+  },
+  {
+   "id": "13.3.1",
+   "title": "Examples of Highly Meets (HM) Result Blocks",
+   "hash": "9dcc3983e1b75d4b"
+  },
+  {
+   "id": "13.4",
+   "title": "Moderately Meets (MM)",
+   "hash": "3debdd4b6239ec95"
+  },
+  {
+   "id": "13.4.1",
+   "title": "Examples of Moderately Meets (MM) Result Blocks",
+   "hash": "b2d444a215237443"
+  },
+  {
+   "id": "13.5",
+   "title": "Slightly Meets (SM)",
+   "hash": "416f36a6c55718fd"
+  },
+  {
+   "id": "13.5.1",
+   "title": "Examples of Slightly Meets (SM) Result Blocks",
+   "hash": "3fee344633b108fe"
+  },
+  {
+   "id": "13.6",
+   "title": "Fails to Meet (FailsM)",
+   "hash": "5df99e7ffd178e8a"
+  },
+  {
+   "id": "13.6.1",
+   "title": "Examples of Fails to Meet (FailsM) Result Blocks",
+   "hash": "b3538e5733f0487d"
+  },
+  {
+   "id": "13.7",
+   "title": "Needs Met Rating Summary Table",
+   "hash": "0899e61f25a92dea"
+  },
+  {
+   "id": "14.0",
+   "title": "The Relationship between Page Quality and Needs Met",
+   "hash": "ccdc9392e30b5227"
+  },
+  {
+   "id": "15.0",
+   "title": "Rating Porn, Foreign Language, and Did Not Load Results",
+   "hash": "9b3bc08fbfe0459d"
+  },
+  {
+   "id": "15.1",
+   "title": "Porn Flag",
+   "hash": "b4f1bab4d5f3feb6"
+  },
+  {
+   "id": "15.2",
+   "title": "Needs Met Rating for Porn Results",
+   "hash": "e3b0c44298fc1c14"
+  },
+  {
+   "id": "15.2.1",
+   "title": "Needs Met Rating for Clear Non-Porn Intent Queries",
+   "hash": "35bdfc87bd3a5878"
+  },
+  {
+   "id": "15.2.2",
+   "title": "Needs Met Rating for Possible Porn Intent Queries",
+   "hash": "b12d13c1e3e3e5ad"
+  },
+  {
+   "id": "15.2.3",
+   "title": "Needs Met Rating for Clear Porn Intent Queries",
+   "hash": "60662c867e817f4a"
+  },
+  {
+   "id": "15.3",
+   "title": "Reporting Illegal Images",
+   "hash": "1a971140d5441e3e"
+  },
+  {
+   "id": "15.4",
+   "title": "Foreign Language Flag",
+   "hash": "e3b0c44298fc1c14"
+  },
+  {
+   "id": "15.4.1",
+   "title": "Using the Foreign Language Flag",
+   "hash": "c279c8853dc08d0e"
+  },
+  {
+   "id": "15.4.2",
+   "title": "Needs Met Rating for Foreign Language Results",
+   "hash": "66cb6a71991c53c9"
+  },
+  {
+   "id": "15.5",
+   "title": "Did Not Load Flag",
+   "hash": "e3b0c44298fc1c14"
+  },
+  {
+   "id": "15.5.1",
+   "title": "Using the Did Not Load Flag",
+   "hash": "9a1f5f9c231d2a65"
+  },
+  {
+   "id": "15.5.2",
+   "title": "Needs Met Rating and the Did Not Load Flag",
+   "hash": "9da05d3b4b8cc3e8"
+  },
+  {
+   "id": "15.6",
+   "title": "Additional Flags in Some Rating Tasks",
+   "hash": "07af6b3041e52687"
+  },
+  {
+   "id": "16.0",
+   "title": "Many Types of Helpful Results",
+   "hash": "d40dff0b17a887bf"
+  },
+  {
+   "id": "17.0",
+   "title": "Specificity of Queries and Landing Pages",
+   "hash": "f49499f9b29a4914"
+  },
+  {
+   "id": "18.0",
+   "title": "Needs Met Rating and Up-to-Date Information",
+   "hash": "b5b244197780bf72"
+  },
+  {
+   "id": "19.0",
+   "title": "Misspelled and Mistyped Queries and Results",
+   "hash": "e3b0c44298fc1c14"
+  },
+  {
+   "id": "19.1",
+   "title": "Misspelled and Mistyped Queries",
+   "hash": "56c42f19a3863814"
+  },
+  {
+   "id": "19.2",
+   "title": "Name Queries",
+   "hash": "f7567934f7b4ecc9"
+  },
+  {
+   "id": "20.0",
+   "title": "Non-Fully Meets Results for URL Queries",
+   "hash": "b4daa32fc16c4570"
+  },
+  {
+   "id": "21.0",
+   "title": "Product Queries: Importance of Browsing and Researching",
+   "hash": "e4bc0bfa78a4d84d"
+  },
+  {
+   "id": "22.0",
+   "title": "Rating Visit-in-Person Intent Queries",
+   "hash": "fd447a996ff8a2fe"
+  },
+  {
+   "id": "22.1",
+   "title": "Examples Where User Location Does (and Does Not) Matter",
+   "hash": "7ed3439524b93e61"
+  },
+  {
+   "id": "23.0",
+   "title": "Rating English Language Results in Non-English Locales",
+   "hash": "73956b8bf5a6237b"
+  },
+  {
+   "id": "23.1",
+   "title": "Examples of English (and Non-English) Results in Non-English Locales",
+   "hash": "9674baa649f4d88d"
+  },
+  {
+   "id": "24.0",
+   "title": "Rating Dictionary and Encyclopedia Results for Different Queries",
+   "hash": "f2dd93c6f44e7f2c"
+  },
+  {
+   "id": "25.0",
+   "title": "Overview",
+   "hash": "9b997cdcffc7ca4f"
+  },
+  {
+   "id": "26.0",
+   "title": "Acquiring Tasks",
+   "hash": "8b5a411a6f211478"
+  },
+  {
+   "id": "27.0",
+   "title": "Rating Tasks Using the Rating Interface",
+   "hash": "14f3800f7ea815fe"
+  },
+  {
+   "id": "28.0",
+   "title": "Releasing Tasks",
+   "hash": "2900adea28cfb84c"
+  },
+  {
+   "id": "29.0",
+   "title": "Understanding the User Location on the Task Page",
+   "hash": "127122c0575a73c2"
+  },
+  {
+   "id": "30.0",
+   "title": "Reporting Duplicate Results in Tasks",
+   "hash": "e7838eeb8b27a498"
+  },
+  {
+   "id": "30.1",
+   "title": "Pre-Identified Duplicates",
+   "hash": "3d70d80d1b0fc0ee"
+  },
+  {
+   "id": "30.2",
+   "title": "Rater-Identified Duplicates",
+   "hash": "eced64fc9cc0d5bb"
+  },
+  {
+   "id": "30.3",
+   "title": "Reporting Duplicate Results",
+   "hash": "ade5992ef2f0e0cc"
+  },
+  {
+   "id": "31.0",
+   "title": "Simplified Needs Met Tasks",
+   "hash": "3006e7bbbdec2362"
+  }
+ ]
+}
